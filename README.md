@@ -1,6 +1,6 @@
-﻿# selenium-pytest-framework
+# selenium-pytest-framework
 
-[![Selenium tests](https://github.com/3mmario/selenium-pytest-framework/actions/workflows/selenium.yml/badge.svg)](https://github.com/3mmario/selenium-pytest-framework/actions/workflows/selenium.yml)
+[![Selenium tests](https://github.com/ammaralkhatib-qa/selenium-pytest-framework/actions/workflows/selenium.yml/badge.svg)](https://github.com/ammaralkhatib-qa/selenium-pytest-framework/actions/workflows/selenium.yml)
 
 A small, readable UI test automation framework: **Selenium WebDriver + Python + pytest**, built with the Page Object Model and run against the public practice site [the-internet.herokuapp.com](https://the-internet.herokuapp.com).
 
