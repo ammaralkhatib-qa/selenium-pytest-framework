@@ -1,0 +1,5 @@
+selenium>=4.54,<5
+pytest>=9.0,<10
+pytest-html>=4.2,<5
+ruff>=0.17
+black>=26.1
